@@ -1,0 +1,379 @@
+.section { display: none; }
+
+.section.active { display: block; }
+
+
+
+
+
+.cards {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+
+.card {
+  background: #e9f0ff;
+  flex: 1 1 280px;
+  padding: 25px 25px;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0, 34, 68, 0.12);
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: default;
+}
+
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 24px rgba(0, 34, 68, 0.18);
+}
+
+
+.icon {
+  font-size: 3rem;
+  background: #000000;
+  color: #ffd64e;
+  padding: 18px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+}
+
+
+.content h3 {
+  margin: 0 0 10px;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #001a33;
+}
+
+.info-content address,
+.info-content p {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #004080;
+}
+
+
+.info-container a {
+  color: #0059b3;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+.info-content a:hover,
+.info-content a:focus {
+  color: #002244;
+  text-decoration: underline;
+  outline: none;
+}
+
+
+address {
+  font-style: normal;
+  white-space: pre-line;
+}
+
+
+@media (max-width: 700px) {
+  .cards {
+    flex-direction: column;
+    gap: 25px;
+  }
+}
+
+#info-empresa a {
+  text-decoration: none;
+  color: inherit; 
+  
+}
+
+#info-empresa a:hover {
+  text-decoration: underline; 
+}
+
+.t1{
+  text-align: center;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-chocolate {
+  margin-top: auto; 
+  background-color: #813d0c; 
+  color: #ffd64e;
+  text-align: center;
+  padding: 20px 0;
+}
+
+.czl{
+  height: 110px;
+}
+
+.scl{
+  height: 50px;
+}
+
+
+
+.card {
+  margin-bottom: 30px;
+}
+
+
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+
+
+.card-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.card-text {
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+
+.row {
+  margin-bottom: 50px;
+}
+
+
+.card-body {
+  padding: 15px;
+}
+
+
+.navbar-chocolate {
+  background-color: #813d0c !important;
+}
+
+.navbar-chocolate .nav-link,
+.navbar-chocolate .navbar-brand {
+  color: #fff !important;
+}
+
+.navbar-chocolate .nav-link:hover {
+  color: #f8d7b3 !important; 
+}
+
+
+.navbar {
+  font-family: 'IBM Plex Mono', monospace;
+}
+
+.button{
+  background-color: #16bb52;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: px;
+  font-family: Arial, sans-serif;
+  border-radius: 20px;
+}
+
+.button :hover{
+  color: #ffffff;
+}
+
+
+.button {
+  background-color: #25D366;
+  border: none;
+  border-radius: 25px;
+  padding: 12px 24px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.button:hover {
+  background-color: #128C7E; 
+}
+
+
+.button a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  font-family: 'Arial', sans-serif;
+}
+
+
+.button:hover a {
+  color: white;
+}
+
+
+
+
+section.confirmation {
+    max-width: 600px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+section.confirmation h1,
+section.confirmation h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #2c3e50;
+}
+
+
+section.confirmation p {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+
+form#confirmationForm {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+
+form label {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+
+form input,
+form textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+}
+
+form input:focus,
+form textarea:focus {
+    border-color: #3498db;
+    outline: none;
+}
+
+
+form button[type="submit"] {
+    background-color: #030303;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    transition: background-color 0.3s ease;
+}
+
+
+
+#confirmationMessage {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 1rem;
+    display: none;
+    text-align: center;
+     margin-top: 10px;
+    font-weight: bold;
+    display: block;
+  }
+
+
+
+
+#confirmationMessage.success {
+    background-color: white;
+   
+}
+
+
+#confirmationMessage.error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+    display: block;
+}
+
+
+a.button.secondary {
+    display: inline-block;
+    margin-top: 20px;
+    text-align: center;
+    text-decoration: none;
+    color: #3498db;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+}
+
+
+
+@media (max-width: 600px) {
+    section.confirmation {
+        padding: 20px;
+    }
+
+    form button[type="submit"] {
+        font-size: 1rem;
+    }
+}
+
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #fafffe; 
+  color: #3d3d3d;
+}
+
+
+
+.confirmation h1 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 2.5rem;
+  color: #1b1a1a; 
+  margin-bottom: 2rem;
+}
+
+#confirmationForm input,
+#confirmationForm textarea {
+  background: #f3eee9; 
+  border: 2px solid #0e0d0d; 
+  transition: background 0.3s, border-color 0.3s;
+}
+
+#confirmationForm input:focus,
+#confirmationForm textarea:focus {
+  border-color: #FF6F61; 
+  background: #FFF;
+}

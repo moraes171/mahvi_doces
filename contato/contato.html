@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+  <title>Mahvi Doces</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="icon" href="../img/IMG_2493 (1).jpg" type="image/png">
+  </head>
+<body>
+    
+<nav class="navbar navbar-expand-lg navbar-dark navbar-chocolate">
+  <div class="container">
+    <a class="navbar-brand" href="#">Mahvi Doces</a>
+
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="../inicio/index.html" onclick="showSection('inicio', event)">Início</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="../sobre/sobre.html" onclick="showSection('sobre')">Sobre</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="../produtos/produtos.html" onclick="showSection('produtos')">Produtos</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="../contato/contato.html" onclick="showSection('contato')">Contato</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+  
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&display=swap" rel="stylesheet">
+
+
+
+ <section id="info-empresa" class="info-empresa" aria-label="Informações de contato da empresa">
+  <h2 class="t1">Informações da Empresa</h2>
+
+<div style="text-align: center;">
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3654.1262915562224!2d-46.79244908832696!3d-23.671441215558367!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce5306e6dac103%3A0x1150932a79ab5ba0!2sR.%20Sebasti%C3%A3o%20Meira%20Barros%20-%20Parque%20Fernanda%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2005889-400!5e0!3m2!1spt-BR!2sbr!4v1752155455091!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</div>
+
+    <article class="card" role="region" aria-labelledby="telefone-title">
+      <div class="icon" aria-hidden="true"><img width="48" height="48" src="https://img.icons8.com/color/48/whatsapp--v1.png" alt="whatsapp--v1"/></div>
+      <div class="content">
+        <h3 id="telefone-title">WhatsApp</h3>
+        <p><a href="tel:+5511984497773">(11) 984497773</a> </p>
+
+        <button class="button"> <a href="https://wa.me/5511984497773" target="_blank">Fale conosco no WhatsApp</a></button>
+
+      
+      </div>
+    </article>
+
+  
+    </article>
+
+    <article class="card" role="region" aria-labelledby="instagram-title">
+      <div class="icon" aria-hidden="true"><img width="48" height="48" src="https://img.icons8.com/fluency/48/instagram-new.png" alt="instagram-new"/></div>
+      <div class="content">
+        <h3 id="instagram-title">Instagram</h3>
+        <p><a href="https://www.instagram.com/mahvi_docesgourmet" target="_blank" rel="noopener noreferrer">@mahvi_docesgourmet</a></p>
+      </div>
+    </article>
+  </div>
+</section>
+
+
+<section class="confirmation">
+  <div class="container">
+    <h1>Mande sua dúvida por aqui</h1>
+
+    <article id="contact">
+      <form id="confirmationForm">
+        <label for="name">Nome Completo:</label>
+        <input type="text" id="name" name="from_name" placeholder="Seu nome completo" required>
+
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="reply_to" placeholder="Seu e-mail" required>
+
+        <label for="message">Mensagem:</label>
+        <textarea id="message" name="message" placeholder="Escreva uma mensagem..." rows="4"></textarea>
+
+        <button type="submit">ENVIAR</button>
+      </form>
+
+      <div id="confirmationMessage"></div>
+    </article>
+
+  </div>
+</section>
+
+
+
+
+ <footer class="footer-chocolate">
+  <div class="footer-content">
+
+
+   <div>
+      <img class="czl" src="../img/logo_casa_do_zezinho_retina.webp" alt="Logo Casa do Zezinho">
+      <img class="scl" src="../img/SoulCode-Academy-Blue-Horizontal-Branco.png" alt="Logo Soul Code">
+    </div>
+
+    <p>&copy; 2025 Mahvi Doces. Todos os direitos reservados.</p>
+    <p>Feito com 💛 por Vivian & Matheus</p>
+    
+  </div>
+</footer>
+
+  
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+
+  <script src="../contato/main.js"></script>
+</body>
+</html>
